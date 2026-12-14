@@ -12,6 +12,12 @@ For the complete project explanation, visualizations, screenshots, and DAX formu
 
 **[View Complete Jupyter Notebook](https://github.com/jagdis447/psdv-1/blob/master/posts/PowerBi_Blog.ipynb)**
 
+## Project Demo
+
+Watch the project demonstration on YouTube:
+
+**[Watch Project Demo](https://www.youtube.com/watch?v=3kjkQrnONUE)**
+
 ## Key Features
 
 - **Data Import:** Imported restaurant business data using CSV files.
